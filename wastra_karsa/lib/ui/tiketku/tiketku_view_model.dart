@@ -27,7 +27,7 @@ class TiketkuViewModel extends ChangeNotifier {
     try {
       await _repository.loadTickets();
     } catch (_) {
-      _error = 'Gagal memuat tiket. Periksa koneksi lalu coba lagi.';
+      _error = 'Daftar tiket belum dapat dimuat. Silakan coba lagi.';
     } finally {
       _isLoading = false;
       notifyListeners();

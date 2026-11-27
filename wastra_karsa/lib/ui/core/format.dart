@@ -15,3 +15,12 @@ String formatTanggalJam(DateTime d) {
   final menit = d.minute.toString().padLeft(2, '0');
   return '${formatTanggal(d)} · $jam.$menit';
 }
+
+/// Contoh: 150000 -> "Rp 150.000".
+String formatRupiah(int amount) {
+  final digits = amount.toString().replaceAllMapped(
+        RegExp(r'\B(?=(\d{3})+(?!\d))'),
+        (_) => '.',
+      );
+  return 'Rp $digits';
+}

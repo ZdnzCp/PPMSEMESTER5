@@ -56,11 +56,21 @@ class _TiketkuScreenState extends State<TiketkuScreen> {
     return ListView(
       padding: const EdgeInsets.only(bottom: 24),
       children: [
-        _SectionHeader(title: 'Belum Hadir', count: belum.length),
-        if (belum.isEmpty) const _EmptyNote('Semua tiket sudah hadir.'),
+        const Padding(
+          padding: EdgeInsets.fromLTRB(16, 16, 16, 8),
+          child: Text('Centang tiket setelah kamu menghadiri event.'),
+        ),
+        _SectionHeader(title: 'Belum ditandai hadir', count: belum.length),
+        if (belum.isEmpty)
+          const _EmptyNote(
+            'Tidak ada tiket yang menunggu untuk ditandai hadir.',
+          ),
         for (final t in belum) _buildTile(t),
-        _SectionHeader(title: 'Sudah Hadir', count: sudah.length),
-        if (sudah.isEmpty) const _EmptyNote('Belum ada tiket yang dicentang.'),
+        _SectionHeader(title: 'Sudah ditandai hadir', count: sudah.length),
+        if (sudah.isEmpty)
+          const _EmptyNote(
+            'Tiket yang sudah ditandai hadir akan muncul di sini.',
+          ),
         for (final t in sudah) _buildTile(t),
       ],
     );
