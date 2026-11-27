@@ -41,3 +41,4 @@ PS D:\IT\codes\Flut1\wastra_karsa> flutter test
 ```
 
 ## Video Penjelasan
+[Video Penjelasan](https://youtu.be/7d8184JpNzo)
