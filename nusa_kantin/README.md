@@ -1,17 +1,23 @@
-# nusa_kantin
+# NusaTravel
 
-A new Flutter project.
+## Identitas
 
-## Getting Started
+- **Nama:** [Muhammad Zaidan Yazid Ilmani]
+- **NIM:** [20240040184]
+- **Mata Kuliah:** [Pemrograman Perangkat Mobile]
 
-This project is a starting point for a Flutter application.
+## Tampilan Aplikasi
 
-A few resources to get you started if this is your first Flutter project:
+### HP
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+![Home HP](img/home_hp.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![Detail Pesanan HP](img/detail_hp.png)
+
+![Halaman Pesanan Tablet](img/pesanan_hp.png)
+
+### Tablet
+
+![Home dan Detail Pesanan Tablet](img/home_tablet.png)
+
+![Halaman Pesanan Tablet](img/pesanan_tablet.png)
